@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/reduxess1/static/css/main.e4628daf.css",
+    "main.js": "/reduxess1/static/js/main.9e149b7e.js",
+    "index.html": "/reduxess1/index.html",
+    "main.e4628daf.css.map": "/reduxess1/static/css/main.e4628daf.css.map",
+    "main.9e149b7e.js.map": "/reduxess1/static/js/main.9e149b7e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e4628daf.css",
+    "static/js/main.9e149b7e.js"
+  ]
+}
